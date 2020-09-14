@@ -5,6 +5,7 @@ The goal of this project is to improve a business process utilizing an Android a
 
 # Design
 The application will capture pictures of images and use Tesseract OCR to identify container IDs. We will use a simple regular expression to filter out unwanted data and generate all barcodes for the successful search. An android application is perfect for this because we need real-time processing of the image(s). Testing is a matter of making sure the application can recognize text from paper, other monitors, and at various resolutions. We've prototyped the app in Python and it can successfully extract the target data from a picture of the company's PDA devices.
+* Note: [Android Camera API](https://developer.android.com/guide/topics/media/camera) We recommend using the newer class camera2, which works on Android **5.0 (API level 21)** or greater. 
 
 # Risks
 Designing this application for Android will require our team to learn a new IDE. Thankfully, Android applications can be built with Java and is similar to the language use by USI - C#. Our team has limited testing of the application, because the Team Lead is not at work frequently enough for regular real-time testing. It is our goal to develop an application that works on hardware as old as 2016, but also makes the process seamless. All of these risks are mitigated by early and constant development.
