@@ -1,7 +1,7 @@
-1:
-Title: **Initial problem**
-Priority: 1
-Units (Story Points): 21
+1:<br>
+Title: **Initial problem**<br>
+Priority: 1<br>
+Units (Story Points): 21<br>
 As a Fulfillment employee, I want to scan barcodes from my personal device, so that we can complete the sorting process without the use of the physical shipping labels and without having to type the barcodes on the personal device.
 
 2:
