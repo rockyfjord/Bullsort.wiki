@@ -7,13 +7,13 @@ As a Fulfillment employee, I want to scan barcodes from my personal device, so t
 2:<br>
 Title: **Multiple captures**<br>
 Priority: 1<br>
-Units (Story Points):13<br>
+Units (Story Points): 13<br>
 The application should allow as many captures as the user requires. Hitting the finished button will move the application to the screen that displays all barcodes detected by the camera.<br><br>
 
 3:<br>
 Title: **Application keeps captured images**<br>
 Priority: 1<br>
-Units (Story Points):5<br>
+Units (Story Points): 5<br>
 I noticed the application is keeping all of the pictures that I capture in the application's images folder and it keeps generating barcodes for images I've captured in the past. Can you make the application clear the images folder after the barcodes are displayed and the user hits 'Done' to return to the main screen?<br><br>
 
 4:<br>
