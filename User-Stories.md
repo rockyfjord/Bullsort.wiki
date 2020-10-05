@@ -44,7 +44,7 @@ As a Team Member that uses backroom location barcodes frequently, I'd like the a
 Title: **Save Store location setting**<br>
 Priority: 4<br>
 Units (Story Points): 1<br>
-As an employee at another store, I don't like entering my store ID when I use the application. Can you have the Bullsort application remember my storeID setting?
+As an employee at another store, I don't like entering my store ID when I use the application. Can you have the Bullsort application remember my storeID setting?<br><br>
 
 9:<br>
 Title: **Delay before displaying the barcodes**<br>
