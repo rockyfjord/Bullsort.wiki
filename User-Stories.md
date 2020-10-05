@@ -17,7 +17,7 @@ Units (Story Points): 5<br>
 I noticed the application is keeping all of the pictures that I capture in the application's images folder and it keeps generating barcodes for images I've captured in the past. Can you make the application clear the images folder after the barcodes are displayed and the user hits 'Done' to return to the main screen?<br><br>
 
 4:<br>
-Title: **Store location setting**<br>
+Title: **App doesn't work at all stores**<br>
 Priority: 1<br>
 Units (Story Points): 2<br>
 As an employee at another store, I'd like to be able to use this application for container IDs. Could you add a feature that allows the user to enter the 4-digit store ID?<br><br>
@@ -34,14 +34,20 @@ Priority: 3<br>
 Units (Story Points): 2<br>
 As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle the location format as well. This way you can capture either a single/list of 13 digit shipping barcodes or a single/list of location IDs using the camera. They are in the format 01A 000A00 - Backroom, row, section, divider.<br><br>
 
-6:<br>
+7:<br>
 Title: **Cooler and Freezer Locations not working**<br>
 Priority: 3<br>
 Units (Story Points): 1<br>
 As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle dairy, meat, produce and frozen coolers as well. I noticed these locations appear like 01C, 01M, 01P, 01F, etc.<br><br>
 
-7:<br>
+8:<br>
 Title: **Save Store location setting**<br>
 Priority: 4<br>
 Units (Story Points): 1<br>
 As an employee at another store, I don't like entering my store ID when I use the application. Can you have the Bullsort application remember my storeID setting?
+
+9:<br>
+Title: **Delay before displaying the barcodes**<br>
+Priority: 4<br>
+Units (Story Points): 13<br>
+There is a slight delay before displaying the barcodes after capturing multiple images. Can this be smoothed out?
