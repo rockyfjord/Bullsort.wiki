@@ -10,4 +10,4 @@ The application will capture pictures of images and use Tesseract OCR to identif
 
 # Risks
 Designing this application for Android will require our team to learn a new IDE. Thankfully, Android applications can be built with Java and is similar to the language use by USI - C#. Our team has limited testing of the application, because the Team Lead is not at work frequently enough for regular real-time testing. It is our goal to develop an application that works on hardware as old as 2016, but also makes the process seamless. All of these risks are mitigated by early and constant development.
-Team is exploring the simplicity of Kotlin + CameraX module.
+Team is exploring the simplicity of Kotlin + CameraX module. Also Google's ML kit for text recognition https://developers.google.com/ml-kit/vision/text-recognition/android
