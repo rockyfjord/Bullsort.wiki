@@ -15,3 +15,9 @@ We discussed the number Activity screens, number of buttons required, and workfl
 Entire team present.  
 **Meeting Summary**  
 We discussed the classes required. Activities (extends AppCompatActivity), OnCreate(), NewActivity(View), Tesseract, camera2, ZXing. Each team member is working on lab 4 and can reference the App flowchart on the design page.
+
+**Meeting Date** Oct 12, 2020  
+**Duration** 20 minutes  
+Entire team present.  
+**Meeting Summary**  
+Team is working to get a camera preview on the capture screen. Since we will be unable to move forward with the project without it, all team members are working to come up with a solution. "CameraX makes it easier to add camera capabilities to your app. The library provides a number of compatibility fixes and workarounds to help make the developer experience consistent across many devices." Locally, one team member will try using a combination of Kotlin + CameraX to see if it makes development any easier.
