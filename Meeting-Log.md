@@ -21,3 +21,9 @@ We discussed the classes required. Activities (extends AppCompatActivity), OnCre
 Entire team present.  
 **Meeting Summary**  
 Team is working to get a camera preview on the capture screen. Since we will be unable to move forward with the project without it, all team members are working to come up with a solution. "CameraX makes it easier to add camera capabilities to your app. The library provides a number of compatibility fixes and workarounds to help make the developer experience consistent across many devices." Locally, one team member will try using a combination of Kotlin + CameraX to see if it makes development any easier. Also [Google's ML kit for text recognition](https://developers.google.com/ml-kit/vision/text-recognition/android)
+
+**Meeting Date** Oct 14, 2020  
+**Duration** 20 minutes  
+Rockford, Sean, Duane.
+**Meeting Summary**  
+Sean was able to use existing camera app to take a picture and display the result and pushed changes to the repository. Locally, Rockford has been working to use CameraX to both display the preview and analyze the text with google.mlkit.vision. Updating the global list of barcodes extracted this way presents a new problem that we can hopefully resolve with a blocking queue and a thread that only consumes updates from the queue.
