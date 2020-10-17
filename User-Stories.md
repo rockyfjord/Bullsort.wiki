@@ -4,11 +4,11 @@ Priority: 1<br>
 Units (Story Points): 21<br>
 As a Fulfillment employee, I want to scan barcodes from my personal device, so that we can complete the sorting process without the use of the physical shipping labels and without having to type the barcodes on the personal device.<br><br>
 
-2:<br>
+~~2:<br>
 Title: **Multiple captures**<br>
 Priority: 1<br>
 Units (Story Points): 13<br>
-The application should allow as many captures as the user requires. Hitting the finished button will move the application to the screen that displays all barcodes detected by the camera.<br><br>
+The application should allow as many captures as the user requires. Hitting the finished button will move the application to the screen that displays all barcodes detected by the camera.~~<br><br>
 
 3:<br>
 Title: **Application keeps captured images**<br>
@@ -46,8 +46,14 @@ Priority: 4<br>
 Units (Story Points): 1<br>
 As an employee at another store, I don't like entering my store ID when I use the application. Can you have the Bullsort application remember my storeID setting?<br><br>
 
-9:<br>
+~~9:<br>
 Title: **Delay before displaying the barcodes**<br>
 Priority: 4<br>
 Units (Story Points): 13<br>
-There is a slight delay before displaying the barcodes after capturing multiple images. Can this be smoothed out?
+There is a slight delay before displaying the barcodes after capturing multiple images. Can this be smoothed out?<br><br>~~
+
+10:<br>
+Title: **Camera captures incorrect barcodes**<br>
+Priority: 4<br>
+Units (Story Points): 5<br>
+Can the app check a barcode against the others captured to see how similar the first 7 digits are? This would help to filter out false positives.
