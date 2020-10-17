@@ -8,8 +8,8 @@ As a Fulfillment employee, I want to scan barcodes from my personal device, so t
 Title: **Multiple captures**<br>
 Priority: 1<br>
 Units (Story Points): 13<br>
-The application should allow as many captures as the user requires. Hitting the finished button will move the application to the screen that displays all barcodes detected by the camera.~~<br><br>
-Dev note: The application no longer requires image capture.
+The application should allow as many captures as the user requires. Hitting the finished button will move the application to the screen that displays all barcodes detected by the camera.~~<br>
+Dev note: The application no longer requires image capture.<br><br>
 
 3:<br>
 Title: **Application keeps captured images**<br>
@@ -33,15 +33,15 @@ The max number of shipping barcodes that an employee can scan at a time is 50. T
 Title: **Additional Feature**<br>
 Priority: 3<br>
 Units (Story Points): 2<br>
-As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle the location format as well. This way you can capture either a single/list of 13 digit shipping barcodes or a single/list of location IDs using the camera. They are in the format 01A 000A00 - Backroom, row, section, divider.<br><br>~~
-Dev note: We've added these to the image analysis.
+As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle the location format as well. This way you can capture either a single/list of 13 digit shipping barcodes or a single/list of location IDs using the camera. They are in the format 01A 000A00 - Backroom, row, section, divider.<br>~~
+Dev note: We've added these to the image analysis.<br><br>
 
 ~~7:<br>
 Title: **Cooler and Freezer Locations not working**<br>
 Priority: 3<br>
 Units (Story Points): 1<br>
-As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle dairy, meat, produce and frozen coolers as well. I noticed these locations appear like 01C, 01M, 01P, 01F, etc.<br><br>~~
-Dev note: There was a minor issue with the regular expression patters. Let us know of any outlier cases.
+As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle dairy, meat, produce and frozen coolers as well. I noticed these locations appear like 01C, 01M, 01P, 01F, etc.<br>~~
+Dev note: There was a minor issue with the regular expression patters. Let us know of any outlier cases.<br><br>
 
 8:<br>
 Title: **Save Store location setting**<br>
@@ -53,8 +53,8 @@ As an employee at another store, I don't like entering my store ID when I use th
 Title: **Delay before displaying the barcodes**<br>
 Priority: 4<br>
 Units (Story Points): 13<br>
-There is a slight delay before displaying the barcodes after capturing multiple images. Can this be smoothed out?<br><br>~~
-Dev note: We are continually working to improve this application.
+There is a slight delay before displaying the barcodes after capturing multiple images. Can this be smoothed out?<br>~~
+Dev note: We are continually working to improve this application.<br><br>
 
 10:<br>
 Title: **Camera captures incorrect barcodes**<br>
