@@ -11,11 +11,12 @@ Units (Story Points): 13<br>
 The application should allow as many captures as the user requires. Hitting the finished button will move the application to the screen that displays all barcodes detected by the camera.~~<br>
 Dev note: The application no longer requires image capture.<br><br>
 
-3:<br>
+~~3:<br>
 Title: **Application keeps captured images**<br>
 Priority: 1<br>
 Units (Story Points): 5<br>
-I noticed the application is keeping all of the pictures that I capture in the application's images folder and it keeps generating barcodes for images I've captured in the past. Can you make the application clear the images folder after the barcodes are displayed and the user hits 'Done' to return to the main screen?<br><br>
+I noticed the application is keeping all of the pictures that I capture in the application's images folder and it keeps generating barcodes for images I've captured in the past. Can you make the application clear the images folder after the barcodes are displayed and the user hits 'Done' to return to the main screen?~~<br>
+Dev note: The app now properly clears appdata.
 
 4:<br>
 Title: **App doesn't work at all stores**<br>
@@ -56,8 +57,21 @@ Units (Story Points): 13<br>
 There is a slight delay before displaying the barcodes after capturing multiple images. Can this be smoothed out?<br>~~
 Dev note: We are continually working to improve this application.<br><br>
 
-10:<br>
+~~10:<br>
+Title: **Capture screen needs Clear button**<br>
+Priority: 4<br>
+Units (Story Points): 1<br>
+Please add a clear button to reset the Capture process.~~<br>
+Dev not: For now, this button restarts the activity. When we implement ViewModel, the screen will no longer flash back to itself.<br>
+
+11:<br>
 Title: **Camera captures incorrect barcodes**<br>
 Priority: 4<br>
 Units (Story Points): 5<br>
-Can the app check a barcode against the others captured to see how similar the first 7 digits are? This would help to filter out false positives.
+Can the app check a barcode against the others captured to see how similar the first 7 digits are? This would help to filter out false positives.<br><br>
+
+12:<br>
+Title: **Camera begins scanning too quickly**<br>
+Priority: 4<br>
+Units (Story Points): 13<br>
+It might be better to capture each picture manually and have ML Kit process the saved images in real time. Sometimes it's difficult to keep the camera at the appropriate height for real time vision.
