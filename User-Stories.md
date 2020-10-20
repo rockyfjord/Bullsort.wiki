@@ -91,4 +91,4 @@ Title: **Capture screen needs Clear button**<br>
 Priority: 4<br>
 Units (Story Points): 1<br>
 Please add a clear button to reset the Capture process.~~<br>
-Dev note: Added clear button.<br>
+Dev note: Added clear button.<br><br>
