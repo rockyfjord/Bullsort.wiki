@@ -85,7 +85,7 @@ You should add an advanced user interface with options to add your own regular e
 
 14:<br>
 Title: **iPhone app**<br>
-Priority: 4181
-Units (Story Points): 
+Priority: 5
+Units (Story Points): ∞
 Please make an iPhone version of this app!<br>
 Dev note: We'll think about it. In the meantime, Droids are cheap!<br><br>
