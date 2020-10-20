@@ -83,7 +83,7 @@ Priority: 4<br>
 Units (Story Points): 21<br>
 You should add an advanced user interface with options to add your own regular expressions and be able to select from among the ones added.<br><br>
 
-14:
+14:<br>
 Title: **iPhone app**<br>
 Priority: 4181
 Units (Story Points): 
