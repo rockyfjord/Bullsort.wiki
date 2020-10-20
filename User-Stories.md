@@ -3,7 +3,7 @@ Title: **Initial problem**<br>
 Priority: 1<br>
 Units (Story Points): 21<br>
 As a Fulfillment employee, I want to scan barcodes from my personal device, so that we can complete the sorting process without the use of the physical shipping labels and without having to type the barcodes on the personal device.!!~~<br>
-Dev note: We are confident in our Team's ability to deliver an Android application that meets or exceeds the business requirements.<br>
+Dev note: We are confident in our Team's ability to deliver an Android application that meets or exceeds the business requirements.<br><br>
 
 ~~02:<br>
 Title: **Multiple captures**<br>
