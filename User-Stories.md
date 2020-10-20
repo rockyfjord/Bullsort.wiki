@@ -74,7 +74,7 @@ Can the app check a barcode against the others captured to see how similar the f
 Title: **Camera begins scanning too quickly**<br>
 Priority: 4<br>
 Units (Story Points): 13<br>
-It might be better to capture each picture manually and have the ML Kit process the saved images in real-time. Sometimes it's difficult to keep the camera at the appropriate height for real-time vision.
+It might be better to capture each picture manually and have the ML Kit process the saved images in real-time. Sometimes it's difficult to keep the camera at the appropriate height for real-time vision.<br><br>
 
 13:
 Title: Customize the scanner
