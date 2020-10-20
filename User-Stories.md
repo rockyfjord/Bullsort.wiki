@@ -18,11 +18,12 @@ Units (Story Points): 5<br>
 I noticed the application is keeping all of the pictures that I capture in the application's images folder and it keeps generating barcodes for images I've captured in the past. Can you make the application clear the images folder after the barcodes are displayed and the user hits 'Done' to return to the main screen?~~<br>
 Dev note: The app now properly clears AppData.
 
-04:<br>
+~~04:<br>
 Title: **App doesn't work at all stores**<br>
 Priority: 1<br>
 Units (Story Points): 2<br>
-As an employee at another store, I'd like to be able to use this application for container IDs. Could you add a feature that allows the user to enter the 4-digit store ID?<br><br>
+As an employee at another store, I'd like to be able to use this application for container IDs. Could you add a feature that allows the user to enter the 4-digit store ID?~~<br>
+Dev note: You can now enter a 4 digit storeId.<br><br>
 
 05:<br>
 Title: **Enumerate the barcodes generated**<br>
