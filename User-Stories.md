@@ -76,8 +76,8 @@ Priority: 4<br>
 Units (Story Points): 13<br>
 It might be better to capture each picture manually and have the ML Kit process the saved images in real-time. Sometimes it's difficult to keep the camera at the appropriate height for real-time vision.<br><br>
 
-13:
-Title: Customize the scanner
-Priority: 4
-Units (Story Points): 21
+13:<br>
+Title: Customize the scanner<br>
+Priority: 4<br>
+Units (Story Points): 21<br>
 You should add an advanced user interface with options to add your own regular expressions and be able to select from among the ones added.<br><br>
