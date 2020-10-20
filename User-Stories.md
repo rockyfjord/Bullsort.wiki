@@ -80,4 +80,4 @@ It might be better to capture each picture manually and have the ML Kit process 
 Title: Customize the scanner
 Priority: 4
 Units (Story Points): 21
-You should add an advanced user interface with options to add your own regular expressions and be able to select from among the ones added.
+You should add an advanced user interface with options to add your own regular expressions and be able to select from among the ones added.<br><br>
