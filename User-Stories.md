@@ -1,3 +1,40 @@
+05:<br>
+Title: **Enumerate the barcodes generated**<br>
+Priority: 2<br>
+Units (Story Points): 5<br>
+The max number of shipping barcodes that an employee can scan at a time is 50. There needs to be an indicator for the number of barcodes or multiple pages if the number of barcodes is greater than 50.<br><br>
+
+08:<br>
+Title: **Save Store location setting**<br>
+Priority: 4<br>
+Units (Story Points): 1<br>
+As an employee at another store, I don't like entering my store ID when I use the application. Can you have the Bullsort application remember my storeID setting?<br><br>
+
+11:<br>
+Title: **Camera captures incorrect barcodes**<br>
+Priority: 4<br>
+Units (Story Points): 5<br>
+Can the app check a barcode against the others captured to see how similar the first 7 digits are? This would help to filter out false positives.<br><br>
+
+12:<br>
+Title: **Camera begins scanning too quickly**<br>
+Priority: 4<br>
+Units (Story Points): 13<br>
+It might be better to capture each picture manually and have the ML Kit process the saved images in real-time. Sometimes it's difficult to keep the camera at the appropriate height for real-time vision.<br><br>
+
+13:<br>
+Title: **Customize the scanner**<br>
+Priority: 4<br>
+Units (Story Points): 21<br>
+You should add an advanced user interface with options to add your own regular expressions and be able to select from among the ones added.<br><br>
+
+14:<br>
+Title: **iPhone app**<br>
+Priority: 5<br>
+Units (Story Points): #∞<br>
+Please make an iPhone version of this app!<br>
+Dev note: We'll think about it. In the meantime, Droids are cheap!<br><br>
+
 ~~01:<br>
 Title: **Initial problem**<br>
 Priority: 1<br>
@@ -26,11 +63,6 @@ Units (Story Points): 2<br>
 As an employee at another store, I'd like to be able to use this application for container IDs. Could you add a feature that allows the user to enter the 4-digit store ID?~~<br>
 Dev note: You can now enter a 4 digit storeId.<br><br>
 
-05:<br>
-Title: **Enumerate the barcodes generated**<br>
-Priority: 2<br>
-Units (Story Points): 5<br>
-The max number of shipping barcodes that an employee can scan at a time is 50. There needs to be an indicator for the number of barcodes or multiple pages if the number of barcodes is greater than 50.<br><br>
 
 ~~06:<br>
 Title: **Additional Feature**<br>
@@ -46,11 +78,6 @@ Units (Story Points): 1<br>
 As a Team Member that uses backroom location barcodes frequently, I'd like the application you are working on to handle dairy, meat, produce, and frozen coolers as well. I noticed these locations appear like 01C, 01M, 01P, 01F, etc.<br>~~
 Dev note: There was a minor issue with the regular expression patterns. Let us know of any outlier cases.<br><br>
 
-08:<br>
-Title: **Save Store location setting**<br>
-Priority: 4<br>
-Units (Story Points): 1<br>
-As an employee at another store, I don't like entering my store ID when I use the application. Can you have the Bullsort application remember my storeID setting?<br><br>
 
 ~~09:<br>
 Title: **Delay before displaying the barcodes**<br>
@@ -64,29 +91,4 @@ Title: **Capture screen needs Clear button**<br>
 Priority: 4<br>
 Units (Story Points): 1<br>
 Please add a clear button to reset the Capture process.~~<br>
-Dev note: For now, this button restarts the activity. When we implement ViewModel, the screen will no longer flashback to itself.<br>
-
-11:<br>
-Title: **Camera captures incorrect barcodes**<br>
-Priority: 4<br>
-Units (Story Points): 5<br>
-Can the app check a barcode against the others captured to see how similar the first 7 digits are? This would help to filter out false positives.<br><br>
-
-12:<br>
-Title: **Camera begins scanning too quickly**<br>
-Priority: 4<br>
-Units (Story Points): 13<br>
-It might be better to capture each picture manually and have the ML Kit process the saved images in real-time. Sometimes it's difficult to keep the camera at the appropriate height for real-time vision.<br><br>
-
-13:<br>
-Title: **Customize the scanner**<br>
-Priority: 4<br>
-Units (Story Points): 21<br>
-You should add an advanced user interface with options to add your own regular expressions and be able to select from among the ones added.<br><br>
-
-14:<br>
-Title: **iPhone app**<br>
-Priority: 5<br>
-Units (Story Points): ∞<br>
-Please make an iPhone version of this app!<br>
-Dev note: We'll think about it. In the meantime, Droids are cheap!<br><br>
+Dev note: Added clear button.<br>
