@@ -31,7 +31,7 @@ You should add an advanced user interface with options to add your own regular e
 14:<br>
 Title: **iPhone app**<br>
 Priority: 5<br>
-Units (Story Points): #∞<br>
+Units (Story Points): # ∞<br>
 Please make an iPhone version of this app!<br>
 Dev note: We'll think about it. In the meantime, Droids are cheap!<br><br>
 
