@@ -4,6 +4,12 @@ Priority: 2<br>
 Units (Story Points): 5<br>
 The max number of shipping barcodes that an employee can scan at a time is 50. There needs to be an indicator for the number of barcodes or multiple pages if the number of barcodes is greater than 50.<br><br>
 
+15:<br>
+Title: **Thread that updates GUI getting called multiple times.**<br>
+Priority: 2<br>
+Units (Story Points): 5<br>
+Although it does not affect the output of the barcodes generated, the GUI barcodes edit text adds junk with large lists. Likely because multiple threads are spawned after the text analyzer is called and working simultaneously to update the barcodes list.
+
 08:<br>
 Title: **Save Store location setting**<br>
 Priority: 4<br>
