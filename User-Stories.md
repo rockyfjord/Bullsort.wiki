@@ -39,7 +39,7 @@ Title: **iPhone app**<br>
 Priority: 5<br>
 Units (Story Points): ∞<br>
 Please make an iPhone version of this app!<br>
-Dev note: We'll think about it. In the meantime, Droids are cheap!https://developers.google.com/ml-kit/vision/text-recognition/ios#objc<br><br>
+Dev note: We'll think about it. In the meantime, Droids are cheap! https://developers.google.com/ml-kit/vision/text-recognition/ios#objc<br><br>
 
 ~~01:<br>
 Title: **Initial problem**<br>
