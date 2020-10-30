@@ -1,1 +1,1 @@
-1. [https://github.com/rockyfjord/Bullsort/blob/master/Design/Powerpoints/Bullsort_Phase1.pdf](Phase_1.pdf)
+[Bullsort_Phase1.pdf](https://github.com/rockyfjord/Bullsort/blob/master/Design/Powerpoints/Bullsort_Phase1.pdf)
